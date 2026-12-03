@@ -18,7 +18,7 @@
 
 ## 👋 Hi there
 
-I'm a **Senior Front-end Engineer with 16+ years** building scalable enterprise applications for the **financial** and **energy** sectors.
+I'm a **Senior Front-end Engineer with 17+ years** building scalable enterprise applications for the **financial** and **energy** sectors.
 
 I spend most of my time on the hard parts: turning legacy applications into modern Angular/React platforms **without interrupting the business**, designing **microfrontend architectures** so teams can ship independently, and building **design systems** that keep 190+ store operations, banking products and energy ERPs consistent.
 
